@@ -1,0 +1,37 @@
+fastapi                       -- Allows resume and job description to the system
+uvicorn                       -- Its a server for Fast API
+pandas                        -- For data handling and processing
+numpy                         -- For mathematical calculation
+spacy                         -- For text processing
+sentence-transformers         -- For convert text to vector embeddingss
+pdfminer.six                  -- Extract the text from pdf
+scikit-learn                  -- LLM
+python-multipart              -- Allows fastAPI to read the file
+
+
+
+User Upload Resume
+        │
+        ▼
+FastAPI API
+        │
+        ▼
+python-multipart reads file
+        │
+        ▼
+pdfminer extracts text
+        │
+        ▼
+spaCy processes text
+        │
+        ▼
+SentenceTransformer converts text to vectors
+        │
+        ▼
+scikit-learn calculates similarity
+        │
+        ▼
+pandas organizes results
+        │
+        ▼
+FastAPI returns candidate ranking
